@@ -11,5 +11,5 @@ type EditingPost = Partial<Post>;
 // 一覧表示用のタスクを表す型（必要なものだけ抽出したい）
 type SummaryPost = Pick<Post, 'id' | 'title'>;
 
-// 完了済みのタスクを表す型（内容を変更不可）
-type CompletedPost = Readonly<Post>;
+// 公開済みのタスクを表す型（内容を変更不可）
+type PublishedPost = Readonly<Post>;
